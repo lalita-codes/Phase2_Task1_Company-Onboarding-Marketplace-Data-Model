@@ -1,0 +1,28 @@
+# ==========================================================
+# Student–Job Matching System Configuration File
+# ==========================================================
+
+# Dataset Paths
+data:
+  students_path: "data/students.csv"
+  jobs_path: "data/jobs.csv"
+
+# Output Paths
+output:
+  match_results: "outputs/match_results.csv"
+  metrics: "outputs/metrics.txt"
+  experiment_log: "outputs/experiment_log.txt"
+
+# Matching Configuration
+matching:
+  baseline_threshold: 75
+  top_matches: 10
+
+# Logging Configuration
+logging:
+  log_dir: "logs"
+  log_file: "student_job_matching.log"
+  log_level: "INFO"
+
+# Random Seed
+random_seed: 42
